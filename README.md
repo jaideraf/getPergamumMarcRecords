@@ -14,7 +14,7 @@ If you use an instance of Pergamum version 9 or you want to use a Python tool th
 
 or
 
-- `docker-compose up -d`
+- `docker compose up -d`
 
 ### Locally
 
