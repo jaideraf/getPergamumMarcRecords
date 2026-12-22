@@ -18,7 +18,7 @@ or
 
 ### Locally
 
-- Make sure you have [Node.js](https://nodejs.org/) 18.16.0+ installed.
+- Make sure you have [Node.js](https://nodejs.org/) 26+ installed.
 - Get the source code: `git clone https://github.com/jaideraf/getPergamumMarcRecords && cd getPergamumMarcRecords`
 - Install dependencies: `npm install`
 - Start the application: `npm start`
